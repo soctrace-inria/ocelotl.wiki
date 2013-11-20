@@ -11,6 +11,6 @@ Careful: for lpaggregjni, you must set `configuration` variables `TARGET_PACKAGE
 `TARGET_PACKAGE=fr.inria.soctrace.tools.ocelotl.core.lpaggreg.jni`
 `OUTPUT_DIRECTORY=[...]/ocelotl/fr.inria.soctrace.tools.ocelotl.core/src/fr/inria/soctrace/tools/ocelotl/core/lpaggreg/jni/`
 
-## Install
+## FrameSoC Framework
 
-Import all projects in a FrameSoC Eclipse.
+FrameSoC framework is not released yet. You should contact the responsibles of the project to obtain a pre-release version.
