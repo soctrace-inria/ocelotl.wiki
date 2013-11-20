@@ -1,5 +1,3 @@
-## Installation
-
 ### Dependancies
 
 Compile and install following libraries:
@@ -25,13 +23,13 @@ We describe the protocol for Eclipse Kepler Release. For other releases, adaptat
 Once you have configured Eclipse with FrameSoC (or get a stand-alone version of FrameSoC), you have to import all the projects contained in Ocelotl repository:
 _File > Import > Existing Projects into Workspace_
 
-## Initialization
+### Initialization
 
 1. Launch the FrameSoC perspective: _Windows > Open Perspective > FrameSoC_
 2. Initialize the system: _FrameSoC > Management > Initialize System_ and follow the instructions.
 3. Add the analysis tools: _FrameSoC > Management > Manage Tools_ and actualize tool list.
 
-## Launch Ocelotl
+### Launch Ocelotl
 
 After importing at least one trace in FrameSoC (see PajeTraceManager Wiki for an example with Pajé traces), launch Ocelotl analysis tool:
 _FrameSoC > Trace Analysis > Launch Analysis Tool_ and select Ocelotl. No argument is required.
