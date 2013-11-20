@@ -38,3 +38,14 @@ _FrameSoC > Trace Analysis > Launch Analysis Tool_ and select Ocelotl. No argume
 
 ## How to Analyze a Trace with Ocelotl
 
+### Trace Format Compatibility
+
+For the moment, only Pajé trace files are compatible with Ocelotl. An Pajé trace importer is provided in the Ocelotl project (see the related Wiki). A generic module will be available soon for basic analysis of other trace formats. It will be also possible to add its own analysis modules for extern trace formats and other analysis types.
+
+### Configure Analysis Parameters
+
+1. Choose a trace with the dedicated combo box. If a trace has been imported after Ocelotl is launched, you can actualize trace list with button refresh. Next combos will be available after trace selection.
+2. Choose a Time Aggregation Operator. This operator will compute a microscopic model of the trace by a time slicing operation. Several operators are available:
+    * Pajé format compatible operators:
+        1. State Sum: this operator is only compatible with PajeSetStates events. You need to specify these event types in _State Event Types_ list of _Settings_ dialog box. It computes a two dimensional matrix where metric is the activity time of each EventProducer by time slice. You need to specifiy what states are considered as _inactive_ by setting related value in _IDLE states_ list _Settings_ dialog box.
+
