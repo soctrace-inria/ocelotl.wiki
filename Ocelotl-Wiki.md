@@ -6,7 +6,7 @@ lpaggreg (https://github.com/dosimont/lpaggreg)
 
 lpaggregjni (https://github.com/dosimont/lpaggregjni)
 
-Careful: for lpaggregjni, you must correctly set swig.sh variables to generate .java files in ocelotl.core plug-in directory.
+Careful: for lpaggregjni, you must correctly set swig.sh variables to generate .java files in `.../ocelotl/ fr.inria.soctrace.tools.ocelotl.core/src/fr/inria/soctrace/tools/ocelotl/core/lpaggreg/jni/` directory.
 
 Compiler g++ and swig are needed.
 
