@@ -44,10 +44,14 @@ For the moment, only Pajé trace files are compatible with Ocelotl. An Pajé tra
 
 ### Configure Analysis Parameters
 
-1. Choose a trace with the dedicated combo box. If a trace has been imported after Ocelotl is launched, you can actualize trace list with button refresh. Next combos will be available after trace selection.
-2. Choose a Time Aggregation Operator. This operator will compute a microscopic model of the trace by a time slicing operation. Several operators are available:
+1. **Select a trace** with the dedicated combo box. If a trace has been imported after Ocelotl is launched, you can actualize trace list with button refresh. Next combos will be available after trace selection.
+2. **Select a Time Aggregation Operator**. This operator will compute a microscopic model of the trace by a time slicing operation. Several operators are available:
     * Pajé format compatible operators:
         1. **State Sum**: this operator computes a two dimensional matrix where metric is the activity time of each EventProducer by time slice. It is only compatible with PajeSetState events. Once selected, a _settings_ window opens. You need to specify these event types in _State Event Types_ list of this dialog box, and what states are considered as _inactive_ by setting related value in _IDLE states_ list.
         2. **State Sum (normalized)**: same than State Sum, but values are normalized
-        3. **State Sum Type**: same than State Sum, but this time, generated matrix is tri-dimensional and state values forms this new dimension. Specifify _inactive_ states is not mandatory anymore, but stays possible to remove event values that does not interest the analyst. Careful: microscopic model size depends of state value number, and can increase much computation time and memory utilization if they are too numerous. In the case where computation is too long, you should decrease EventProducer or time slice number (tuning of these parameters is explained in following steps)
+        3. **State Sum Type**: same than State Sum, but this time, generated matrix is tri-dimensional and state different values forms this new dimension. Specifify _inactive_ states is not mandatory anymore, but stays possible to remove event values that does not interest the analyst. Careful: microscopic model size depends of state value number, and can increase much computation time and memory utilization if they are too numerous. In the case where computation is too long, you should decrease EventProducer or time slice number (tuning of these parameters is explained in following steps)
         4. **State Sum Type (PushPop)**: same than State Sum Type, but compatible with PajePushState and PajePopState events. Should be used if the user does not know trace contents.
+3. Select a Space Aggregation Operator. This operator enable to choose different kind of representations of the trace. Their availability depends of which Time Aggregation Operator is selected.
+    1. No aggregation: represents the trace with aggregated parts, without displaying information inside each aggregate
+    2. State distribution: shows, for each aggregate, the state proportion: this metric is calculated by summing state values of all EventProducers involve in the aggregation, and represented with an area chart.
+Values that are too weak to be represented are aggregated. Content of each area is shown with a tool tip by hovering the mouse over it.
