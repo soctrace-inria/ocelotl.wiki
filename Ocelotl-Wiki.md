@@ -1,4 +1,4 @@
-# Dependancies
+## Dependancies
 
 Compile and install following libraries:
 
@@ -10,6 +10,6 @@ Careful: for lpaggregjni, you must correctly set swig.sh variables to generate .
 
 Compiler g++ and swig are needed.
 
-# Install
+## Install
 
 Import all projects in a FrameSoC Eclipse.
