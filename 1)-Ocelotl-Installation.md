@@ -13,8 +13,8 @@ For lpaggregjni, you must set `configuration` variables `TARGET_PACKAGE` and `OU
 
 ### FrameSoC Framework
 
-FrameSoC framework is not released yet. You should contact the responsibles of the SoC-Trace project to obtain a pre-release version.
-http://www.minalogic.org/TPL_CODE/TPL_PROJET/PAR_TPL_IDENTIFIANT/2717/99-embedded-electronics-nanoelectronics-technology.htm#.Uoz8RJzuIic
+FrameSoC framework is not released yet. You should contact the responsibles of the SoC-Trace project to obtain a pre-release version:
+vania.marangozova-martin[at]imag[dot]fr
 
 ### Import Ocelotl Project in Eclipse
 
