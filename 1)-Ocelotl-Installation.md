@@ -8,7 +8,7 @@ lpaggregjni (https://github.com/dosimont/lpaggregjni)
 
 For lpaggregjni, you must set `configuration` variables `TARGET_PACKAGE` and `OUTPUT_DIRECTORY` with these values:
 
-`TARGET_PACKAGE=fr.inria.soctrace.tools.ocelotl.core.lpaggreg.jni`
+`TARGET_PACKAGE=fr.inria.soctrace.tools.ocelotl.core.timeaggregmanager.jni`
 
 ### FrameSoC Framework
 
