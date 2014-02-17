@@ -1,4 +1,4 @@
-### Dependancies
+### Dependencies
 
 Compile and install following libraries:
 
