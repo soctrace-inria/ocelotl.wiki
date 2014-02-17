@@ -6,7 +6,7 @@ lpaggreg (https://github.com/dosimont/lpaggreg)
 
 lpaggregjni (https://github.com/dosimont/lpaggregjni)
 
-For lpaggregjni, you must set `configuration` variables `TARGET_PACKAGE` and `OUTPUT_DIRECTORY` with these values:
+For lpaggregjni, you must set `configuration` variables `TARGET_PACKAGE` with this value:
 
 `TARGET_PACKAGE=fr.inria.soctrace.tools.ocelotl.core.timeaggregmanager.jni`
 
