@@ -1,0 +1,32 @@
+#Install
+###Standalone versions
+You can (soon) get Ocelotl for Linux in a standalone package at this address:
+
+Download and unzip the archive, and double-click on the eclipse binary.
+
+###Import from the source
+Alternatively, you can build Ocelotl from the source code. It requires to have the Framesoc framework installed first. You can find Framesoc [at this address](https://github.com/generoso/framesoc). 
+
+Instructions to install Framesoc are available in [the Framesoc wiki](https://github.com/generoso/framesoc/wiki).
+
+Then you can clone this github repository and exports all the projects in your Eclipse workspace via: _File > Import > Existing Projects into Workspace_.
+
+#Setup
+You need at least 4096 MB of memory to be able to launch the standalone version of Ocelotl. However, in order to have better performance, it is recommended to set a higher value (we recommend at least 8192 MB) in the maximal quantity of memory available to Eclipse. To do this, you need to open the eclipse.ini file in the root directory of your eclipse installation, look for the following line: 
+
+`-Xmx####m` (where #### is the current value of maximal memory in megabytes, in the standalone version it should be 4096.)
+
+and change the value with the new one.
+
+# Initialization
+The first time the Framesoc perspective is opened, a configuration wizard will automatically pop up to perform the initial configuration. If you have already performed this step you can skip it.
+
+1. Launch the Framesoc perspective: _Windows > Open Perspective > Framesoc_
+2. Follow the instructions of the configuration wizard.
+
+## Launch Ocelotl
+
+After importing at least one trace in Framesoc ([some example traces are provided by Framesoc](https://github.com/generoso/framesoc/tree/master/test_traces)), launch the Ocelotl analysis tool:
+_Framesoc > Trace Analysis > Launch Analysis Tool_ and select Ocelotl. No argument is required.
+
+For further instructions on how to use Ocelotl, please refer to the [_Ocelotl User guide_](https://github.com/dosimont/ocelotl/raw/master/docs/OCELOTL_userguide.pdf).
