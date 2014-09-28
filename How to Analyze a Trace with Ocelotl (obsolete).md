@@ -1,3 +1,5 @@
+**WARNING: this tutorial is obsolete and does not match with the latest Ocelotl version**
+
 ### Trace Format Compatibility
 
 For the moment, only Pajé trace files are compatible with Ocelotl. An Pajé trace importer is provided in the Ocelotl project (see the related Wiki). A generic module will be available soon for basic analysis of other trace formats. It will be also possible to add its own analysis modules for extern trace formats and other analysis types.
