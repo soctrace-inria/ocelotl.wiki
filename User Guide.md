@@ -5,9 +5,9 @@ You can (soon) get Ocelotl for Linux in a standalone package at this address:
 Download and unzip the archive, and double-click on the eclipse binary.
 
 ###Import from the source
-Alternatively, you can build Ocelotl from the source code. It requires to have the Framesoc framework installed first. You can find Framesoc [at this address](https://github.com/generoso/framesoc). 
+Alternatively, you can build Ocelotl from the source code. It requires to configure a Framesoc development environment as explained in this [wiki page](https://github.com/generoso/framesoc/wiki/Framesoc-Eclipse-Plugin-Development-Environment-Setup)
 
-Instructions to install Framesoc are available in [the Framesoc wiki](https://github.com/generoso/framesoc/wiki).
+Warning: when using Ocelotl from source, you must not use a standalone version of Framesoc, otherwise, Ocelotl will not be recognized among tools.
 
 Then you can clone this github repository and exports all the projects in your Eclipse workspace via: _File > Import > Existing Projects into Workspace_.
 
