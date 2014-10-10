@@ -1,7 +1,7 @@
 #Install
 
 ###Using the update Site
-You can install Ocelotl in Eclispe using the following procedure: Go to _Help > Install New Software_. In the new window, put the following URL in the field _Work with:_ 
+You can install Ocelotl in Eclipse using the following procedure: Go to _Help > Install New Software_. In the new window, put the following URL in the field _Work with:_ 
 
 http://dosimont.github.io/ocelotl/updatesite/
 
