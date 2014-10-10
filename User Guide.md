@@ -1,15 +1,18 @@
 #Install
-###Standalone versions
-You can (soon) get Ocelotl for Linux in a standalone package at this address:
 
-Download and unzip the archive, and double-click on the eclipse binary.
+###Using the update Site
+You can install Ocelotl in Eclispe using the following procedure: Go to _Help > Install New Software_. In the new window, put the following URL in the field _Work with:_ 
+
+http://dosimont.github.io/ocelotl/updatesite/
+
+and press Enter. The Framesoc and Ocelolt tools should then be available. If Framesoc is not already installed in your Eclipse, select both tools. Then click on _Next_, _Next_, accept the license agreement and click on _Finish_.
 
 ###Import from the source
 Alternatively, you can build Ocelotl from the source code. It requires to configure a Framesoc development environment as explained in this [wiki page](https://github.com/generoso/framesoc/wiki/Framesoc-Eclipse-Plugin-Development-Environment-Setup).
 
 **Warning:** when using Ocelotl from the source, **you must not use a standalone version of Framesoc**, otherwise, Ocelotl will not be recognized among the tools.
 
-Then you can clone this github repository and exports all the projects in your Eclipse workspace via: _File > Import > Existing Projects into Workspace_.
+Then you can clone this github repository and export all the projects in your Eclipse workspace via: _File > Import > Existing Projects into Workspace_.
 
 #Setup
 You need at least 4096 MB of memory to be able to launch the standalone version of Ocelotl. However, in order to have better performance, it is recommended to set a higher value (we recommend at least 8192 MB) in the maximal quantity of memory available to Eclipse. To do this, you need to open the eclipse.ini file in the root directory of your eclipse installation, look for the following line: 
