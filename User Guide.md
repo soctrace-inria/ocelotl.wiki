@@ -1,7 +1,9 @@
 #Install
 
-###Using the update Site
-You can install Ocelotl in Eclipse using the following procedure: Go to _Help > Install New Software_. In the new window, put the following URL in the field _Work with:_ 
+Ocelotl is a plugin for the Eclipse IDE, so you should first [download a version of the Eclispe framework](http://www.eclipse.org/downloads/) (the tested version is [Eclipse Kepler](http://www.eclipse.org/downloads/packages/release/Kepler/SR2)). Ocelotl is part of the [Framesoc framework](http://generoso.github.io/framesoc/), which is also necessary. There are two ways to install Ocelotl:
+
+###Install using the update site (recommended)
+You can install Ocelotl in Eclipse using the following procedure: in Eclipse, go to the menu _Help > Install New Software_. In the new window, put the following URL in the field _Work with:_ 
 
 http://dosimont.github.io/ocelotl/updatesite/
 
@@ -15,7 +17,7 @@ Alternatively, you can build Ocelotl from the source code. It requires to config
 Then you can clone this github repository and export all the projects in your Eclipse workspace via: _File > Import > Existing Projects into Workspace_.
 
 #Setup
-You need at least 4096 MB of memory to be able to launch the standalone version of Ocelotl. However, in order to have better performance, it is recommended to set a higher value (we recommend at least 8192 MB) in the maximal quantity of memory available to Eclipse. To do this, you need to open the eclipse.ini file in the root directory of your eclipse installation, look for the following line: 
+You need at least 4096 MB of memory to be able to launch the standalone version of Ocelotl. However, in order to have better performance, it is recommended to set a higher value (we recommend at least 8192 MB) in the maximal quantity of memory available to Eclipse. To do this, you need to open the _eclipse.ini_ file in the root directory of your eclipse installation, look for the following line: 
 
 `-Xmx####m` (where #### is the current value of maximal memory in megabytes, in the standalone version it should be 4096.)
 
