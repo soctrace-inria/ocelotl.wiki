@@ -5,7 +5,7 @@ Ocelotl is a plugin for the Eclipse IDE, so you should first [download a version
 ###Install using the update site (recommended)
 You can install Ocelotl in Eclipse using the following procedure: in Eclipse, go to the menu _Help > Install New Software_. In the new window, put the following URL in the field _Work with:_ 
 
-http://soctrace-inria.github.io/ocelotl/updatesite/
+http://soctrace-inria.github.io/updatesite/
 
 and press Enter. The Framesoc and Ocelolt tools should then be available. If Framesoc is not already installed in your Eclipse, select both tools. Then click on _Next_, _Next_, accept the license agreement and click on _Finish_.
 
