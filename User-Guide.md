@@ -14,7 +14,7 @@ Alternatively, you can build Ocelotl from the source code. It requires to config
 
 **Warning:** when using Ocelotl from the source, **you must not use a standalone version of Framesoc**, otherwise, Ocelotl will not be recognized among the tools.
 
-Then you can clone this github repository and export all the projects in your Eclipse workspace via: _File > Import > Existing Projects into Workspace_.
+Then you can clone this github repository and import all the projects in your Eclipse workspace via: _File > Import > Existing Projects into Workspace_.
 
 #Setup
 You need at least 4096 MB of memory to be able to launch the standalone version of Ocelotl. However, in order to have better performance, it is recommended to set a higher value (we recommend at least 8192 MB) in the maximal quantity of memory available to Eclipse. To do this, you need to open the _eclipse.ini_ file in the root directory of your eclipse installation, look for the following line: 
