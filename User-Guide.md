@@ -1,6 +1,6 @@
 #Install
 
-Ocelotl is a plugin for the Eclipse IDE, so you should first [download a version of the Eclispe framework](http://www.eclipse.org/downloads/) (the tested version is [Eclipse Kepler](http://www.eclipse.org/downloads/packages/release/Kepler/SR2)). Ocelotl is part of the [Framesoc framework](http:///soctrace-inria.github.io/framesoc/), which is also necessary. There are two ways to install Ocelotl:
+Ocelotl is a plugin for the Eclipse IDE, so you should first [download a version of the Eclispe framework](http://www.eclipse.org/downloads/) (the tested version is [Eclipse Luna](http://www.eclipse.org/downloads/packages/release/Luna/SR2)). Ocelotl is part of the [Framesoc framework](http:///soctrace-inria.github.io/framesoc/), which is also necessary. There are two ways to install Ocelotl:
 
 ###Install using the update site (recommended)
 You can install Ocelotl in Eclipse using the following procedure: in Eclipse, go to the menu _Help > Install New Software_. In the new window, put the following URL in the field _Work with:_ 
@@ -34,4 +34,4 @@ The first time the Framesoc perspective is opened, a configuration wizard will a
 After importing at least one trace in Framesoc ([some example traces are provided by Framesoc](https://github.com/soctrace-inria/framesoc/tree/master/test_traces)), launch the Ocelotl analysis tool:
 _Framesoc > Trace Analysis > Launch Analysis Tool_ and select Ocelotl. No argument is required.
 
-For further instructions on how to use Ocelotl, please refer to the [_Ocelotl User guide_](https://github.com/soctrace-inria/ocelotl/raw/master/docs/OCELOTL_userguide.pdf).
+For further instructions on how to use Ocelotl, please refer to the [_Ocelotl User guide_](https://github.com/soctrace-inria/ocelotl/raw/master/docs/ocelotl_userguide.pdf).
