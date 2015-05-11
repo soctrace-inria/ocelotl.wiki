@@ -1,6 +1,6 @@
 # Summary
 
-This page describes some procedures related to Ocelotl maintenance. It follows the [Framesoc developpers guideline](https://github.com/soctrace-inria/framesoc/wiki/Developer-procedures)
+This page describes some procedures related to Ocelotl maintenance. It follows the [Framesoc developpers guideline](https://github.com/soctrace-inria/framesoc/wiki/Developer-procedures).
 
 # Update Ocelotl website 
 
