@@ -43,7 +43,7 @@ For example:
 - Be sure that `ocelotl/fr.inria.soctrace.tools.ocelotl.maven.master/pom.xml` is up to date.
  It must contain all the modules that compose Ocelotl. If it is not the case, add the modules that are missing.
 
-- Check `ocelotl/fr.inria.soctrace.tools.ocelotl.maven.repository/category.xml`. It musts contain the right metadata and the url to the feature Eclipse plug-in.
+- Check `ocelotl/fr.inria.soctrace.tools.ocelotl.maven.repository/category.xml`. It must contain the right metadata and the url to the feature Eclipse plug-in.
 
 - Go to `ocelotl/fr.inria.soctrace.tools.ocelotl.maven.master`
 
