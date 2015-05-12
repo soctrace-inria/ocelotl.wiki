@@ -88,7 +88,7 @@ Note that the version must have the format `x.y.z`.
   - Some **general tests** are done to verify that all the issues of the milestone are actually done.
   - The user documentation (`ocelotl.doc` repository) is updated, if necessary.
   - The milestone branch is merged into the master and the branch is deleted.
-  - The milestone is closed on GitHub and we can [make a release](https://github.com/soctrace-inria/ocelotl/wiki/Developer-procedures#release-Ocelotl).
+  - The milestone is closed on GitHub and we can [make a release](https://github.com/soctrace-inria/ocelotl/wiki/Developer-procedures#making-a-github-release).
 - Note: **The master should always contain a stable version**.
 
 ## External contributions
