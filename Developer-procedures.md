@@ -82,7 +82,7 @@ Note that the version must have the format `x.y.z`.
 - Different issues are grouped into [milestones](https://github.com/soctrace-inria/Ocelotl/milestones).
 - Milestones correspond to new releases.
 - Milestone names are the same as the tag that will be use for the GitHub release (e.g., `vx.y.z`).
-- The development of all the issues of a given **milestone** is done in a specific **branch** of the master. For example, the milestone `v1.0.6` could be managed on a branch named `milestone-1.0.6`.
+- The development of all the issues of a given **milestone** is done in a specific **branch** of the master. For example, the milestone `Version 1.0.6` could be managed on a branch named `milestone-1.0.6`.
 - When an issue has been dealt with, some **test** are done to verify that all is good and the issue is closed.
 - When all the issues of the milestone are closed, the following steps are done:
   - Some **general tests** are done to verify that all the issues of the milestone are actually done.
