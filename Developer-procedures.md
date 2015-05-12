@@ -79,7 +79,7 @@ Note that the version must have the format `x.y.z`.
 ## Internal contributions
 
 - The development tasks planned for Ocelotl are described as GitHub [issues](https://github.com/soctrace-inria/ocelotl/issues).
-- Different issues are grouped into [milestones](https://github.com/soctrace-inria/Ocelotl/milestones).
+- Different issues are grouped into [milestones](https://github.com/soctrace-inria/ocelotl/milestones).
 - Milestones correspond to new releases.
 - Milestone names are the same as the tag that will be use for the GitHub release (e.g., `vx.y.z`).
 - The development of all the issues of a given **milestone** is done in a specific **branch** of the master. For example, the milestone `Version 1.0.6` could be managed on a branch named `milestone-1.0.6`.
@@ -88,7 +88,7 @@ Note that the version must have the format `x.y.z`.
   - Some **general tests** are done to verify that all the issues of the milestone are actually done.
   - The user documentation (`ocelotl.doc` repository) is updated, if necessary.
   - The milestone branch is merged into the master and the branch is deleted.
-  - The milestone is closed on GitHub and we can [make a release](https://github.com/soctrace-inria/Ocelotl/wiki/Developer-procedures#release-Ocelotl).
+  - The milestone is closed on GitHub and we can [make a release](https://github.com/soctrace-inria/ocelotl/wiki/Developer-procedures#release-Ocelotl).
 - Note: **The master should always contain a stable version**.
 
 ## External contributions
