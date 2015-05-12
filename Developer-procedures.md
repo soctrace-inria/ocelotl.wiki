@@ -70,8 +70,8 @@ Note that the version must have the format `x.y.z`.
 - Go to the Ocelotl [release](https://github.com/soctrace-inria/ocelotl/releases) page.
 - Press *Draft a new release*.
 - In the *Tag version* text field, specify the version tag in the format `vx.y.z`, where `x.y.z` must be the same as before.
-- In the *Release title* text field, specify the version name using the format `version x.y.z`, where `x.y.z` must be the same as before.
-- Optionally describe the release.
+- In the *Release title* text field, specify the version name using the format `vx.y.z`, where `x.y.z` must be the same as before.
+- Optionally describe the release. A good practice is to summarize what has be done during the milestone using the title of its issues.
 - Press *Publish Release*.
 
 # Development workflow management
@@ -83,10 +83,10 @@ Note that the version must have the format `x.y.z`.
 - Milestones correspond to new releases.
 - Milestone names are the same as the tag that will be use for the GitHub release (e.g., `vx.y.z`).
 - The development of all the issues of a given **milestone** is done in a specific **branch** of the master. For example, the milestone `Version 1.0.6` could be managed on a branch named `milestone-1.0.6`.
-- When an issue has been dealt with, some **test** are done to verify that all is good and the issue is closed.
+- When an issue has been dealt with, some **tests** are done to verify that all is good and the issue is closed.
 - When all the issues of the milestone are closed, the following steps are done:
   - Some **general tests** are done to verify that all the issues of the milestone are actually done.
-  - The user documentation (`Ocelotl.doc` repository) is updated, if necessary.
+  - The user documentation (`ocelotl.doc` repository) is updated, if necessary.
   - The milestone branch is merged into the master and the branch is deleted.
   - The milestone is closed on GitHub and we can [make a release](https://github.com/soctrace-inria/Ocelotl/wiki/Developer-procedures#release-Ocelotl).
 - Note: **The master should always contain a stable version**.
